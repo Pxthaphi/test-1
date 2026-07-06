@@ -1,7 +1,7 @@
 :root {
-  --bg: #0f172a;
-  --accent: #38bdf8;
-  --text: #e2e8f0;
+  --bg: #1a1024;
+  --accent: #c084fc;
+  --text: #ede9fe;
 }
 
 * {
@@ -45,8 +45,24 @@ body {
   font-size: 1.1rem;
 }
 
+.cta {
+  display: inline-block;
+  margin-top: 1.75rem;
+  padding: 0.7rem 1.6rem;
+  border-radius: 10px;
+  background: var(--accent);
+  color: #1a1024;
+  font-weight: 600;
+  text-decoration: none;
+  transition: transform 0.15s ease;
+}
+
+.cta:hover {
+  transform: translateY(-2px);
+}
+
 .hero footer {
   margin-top: 2rem;
   font-size: 0.85rem;
-  color: #475569;
+  color: #7c6f95;
 }
